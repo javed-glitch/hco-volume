@@ -1,0 +1,178 @@
+{
+ "updated": "2026-11-23",
+ "groups": [
+  "Satellites",
+  "Swing-eligible",
+  "Watch",
+  "Core"
+ ],
+ "symbols": [
+  {
+   "sym": "TSLA",
+   "group": "Satellites",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "options",
+    "intraday"
+   ]
+  },
+  {
+   "sym": "PLTR",
+   "group": "Satellites",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "options",
+    "intraday"
+   ]
+  },
+  {
+   "sym": "NVDA",
+   "group": "Satellites",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "options",
+    "intraday"
+   ]
+  },
+  {
+   "sym": "ZETA",
+   "group": "Satellites",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "options",
+    "intraday"
+   ]
+  },
+  {
+   "sym": "AMAT",
+   "group": "Swing-eligible",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "options",
+    "intraday"
+   ]
+  },
+  {
+   "sym": "AMD",
+   "group": "Swing-eligible",
+   "ccy": "$",
+   "feeds": [
+    "cycle"
+   ]
+  },
+  {
+   "sym": "MU",
+   "group": "Swing-eligible",
+   "ccy": "$",
+   "feeds": [
+    "cycle"
+   ]
+  },
+  {
+   "sym": "AVGO",
+   "group": "Swing-eligible",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "options",
+    "intraday"
+   ]
+  },
+  {
+   "sym": "GOOGL",
+   "group": "Satellites",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "options",
+    "intraday"
+   ]
+  },
+  {
+   "sym": "APP",
+   "group": "Watch",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "options",
+    "intraday"
+   ]
+  },
+  {
+   "sym": "BE",
+   "group": "Satellites",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "options",
+    "intraday"
+   ]
+  },
+  {
+   "sym": "MRVL",
+   "group": "Watch",
+   "ccy": "$",
+   "feeds": [
+    "cycle"
+   ]
+  },
+  {
+   "sym": "VUSA",
+   "group": "Core",
+   "ccy": "\u00a3",
+   "yahoo": "VUSA.L",
+   "feeds": [
+    "cycle"
+   ],
+   "etf": true
+  },
+  {
+   "sym": "ISUS",
+   "group": "Core",
+   "ccy": "\u00a3",
+   "yahoo": "ISUS.L",
+   "pence": true,
+   "feeds": [
+    "cycle"
+   ],
+   "etf": true
+  },
+  {
+   "sym": "ISWD",
+   "group": "Core",
+   "ccy": "\u00a3",
+   "yahoo": "ISWD.L",
+   "pence": true,
+   "feeds": [
+    "cycle"
+   ],
+   "etf": true
+  },
+  {
+   "sym": "EQQQ",
+   "group": "Core",
+   "ccy": "\u00a3",
+   "pence": true,
+   "feeds": [
+    "cycle"
+   ],
+   "etf": true,
+   "yahoo": "EQQQ.L"
+  },
+  {
+   "sym": "SMGB",
+   "group": "Core",
+   "ccy": "\u00a3",
+   "yahoo": "SMGB.L",
+   "feeds": [
+    "cycle"
+   ],
+   "etf": true
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "generated_at": "2026-11-26T19:21:23Z",
+ "registry": "registry",
+ "registry_updated": "2026-11-23",
+ "market_reference_date": "2026-11-25",
+ "symbols": 17,
+ "quality_counts": {
+  "OK": 0,
+  "DEGRADED": 17,
+  "BAD": 0
+ },
+ "per_symbol": {
+  "TSLA": "DEGRADED",
+  "PLTR": "DEGRADED",
+  "NVDA": "DEGRADED",
+  "ZETA": "DEGRADED",
+  "AMAT": "DEGRADED",
+  "AMD": "DEGRADED",
+  "MU": "DEGRADED",
+  "AVGO": "DEGRADED",
+  "GOOGL": "DEGRADED",
+  "APP": "DEGRADED",
+  "BE": "DEGRADED",
+  "MRVL": "DEGRADED",
+  "VUSA": "DEGRADED",
+  "ISUS": "DEGRADED",
+  "ISWD": "DEGRADED",
+  "EQQQ": "DEGRADED",
+  "SMGB": "DEGRADED"
+ },
+ "problems": {},
+ "seconds": 60
+}

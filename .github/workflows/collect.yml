@@ -1,0 +1,49 @@
+name: Collect volume data
+
+on:
+  schedule:
+    # 16:00 UTC Mon-Fri: mid-session (US market has been open about 90 minutes in winter, 30 in summer), so "volume so far today" means something
+    - cron: '0 16 * * 1-5'
+    # 22:15 UTC Mon-Fri: after the US close in both summer and winter time, so the day's final bars are in
+    - cron: '15 22 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-volume
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install yfinance pandas numpy
+
+      - name: Unit tests (nothing is collected or published if these fail)
+        run: python -m unittest discover -s tests
+
+      - name: Collect, check and calculate
+        run: python collect.py
+
+      - name: Publish
+        run: |
+          touch .nojekyll
+          git config user.name "hco-volume-bot"
+          git config user.email "hco-volume-bot@users.noreply.github.com"
+          git add data volume.json status.json symbols_last_good.json .nojekyll
+          if git diff --cached --quiet; then
+            echo "No change to publish"
+          else
+            git commit -m "Volume data $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
