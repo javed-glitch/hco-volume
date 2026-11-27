@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-11-26T19:23:27Z",
+ "generated_at": "2026-11-27T04:16:32Z",
  "registry": "registry",
  "registry_updated": "2026-11-23",
  "market_reference_date": "2026-11-25",
  "symbols": 17,
  "quality_counts": {
-  "OK": 12,
+  "OK": 11,
   "DEGRADED": 5,
-  "BAD": 0
+  "BAD": 1
  },
  "per_symbol": {
   "TSLA": "OK",
   "PLTR": "OK",
-  "NVDA": "OK",
+  "NVDA": "BAD",
   "ZETA": "OK",
   "AMAT": "OK",
   "AMD": "OK",
@@ -28,6 +28,13 @@
   "EQQQ": "DEGRADED",
   "SMGB": "DEGRADED"
  },
- "problems": {},
- "seconds": 61
+ "problems": {
+  "NVDA": {
+   "failed": {
+    "intraday_vs_daily": "hourly bars hold 0.88 of the daily volume (range 0.72 to 1.49, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
+   },
+   "warnings": {}
+  }
+ },
+ "seconds": 62
 }
