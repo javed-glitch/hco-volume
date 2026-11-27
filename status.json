@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-27T04:16:32Z",
+ "generated_at": "2026-11-27T23:55:58Z",
  "registry": "registry",
  "registry_updated": "2026-11-23",
- "market_reference_date": "2026-11-25",
+ "market_reference_date": "2026-11-27",
  "symbols": 17,
  "quality_counts": {
   "OK": 11,
@@ -31,10 +31,10 @@
  "problems": {
   "NVDA": {
    "failed": {
-    "intraday_vs_daily": "hourly bars hold 0.88 of the daily volume (range 0.72 to 1.49, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
+    "intraday_vs_daily": "hourly bars hold 0.89 of the daily volume (range 0.77 to 1.49, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
    },
    "warnings": {}
   }
  },
- "seconds": 62
+ "seconds": 59
 }
