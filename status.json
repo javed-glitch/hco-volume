@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T03:55:33Z",
+ "generated_at": "2026-11-30T20:42:08Z",
  "registry": "registry",
  "registry_updated": "2026-11-23",
- "market_reference_date": "2026-11-27",
+ "market_reference_date": "2026-11-30",
  "symbols": 17,
  "quality_counts": {
   "OK": 11,
@@ -36,5 +36,5 @@
    "warnings": {}
   }
  },
- "seconds": 58
+ "seconds": 59
 }
