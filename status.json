@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-30T20:42:08Z",
+ "generated_at": "2026-12-01T06:32:12Z",
  "registry": "registry",
  "registry_updated": "2026-11-23",
  "market_reference_date": "2026-11-30",
  "symbols": 17,
  "quality_counts": {
-  "OK": 11,
+  "OK": 10,
   "DEGRADED": 5,
-  "BAD": 1
+  "BAD": 2
  },
  "per_symbol": {
   "TSLA": "OK",
@@ -18,7 +18,7 @@
   "AMD": "OK",
   "MU": "OK",
   "AVGO": "OK",
-  "GOOGL": "OK",
+  "GOOGL": "BAD",
   "APP": "OK",
   "BE": "OK",
   "MRVL": "OK",
@@ -31,10 +31,16 @@
  "problems": {
   "NVDA": {
    "failed": {
-    "intraday_vs_daily": "hourly bars hold 0.89 of the daily volume (range 0.77 to 1.49, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
+    "intraday_vs_daily": "hourly bars hold 0.88 of the daily volume (range 0.77 to 2.31, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
+   },
+   "warnings": {}
+  },
+  "GOOGL": {
+   "failed": {
+    "intraday_vs_daily": "hourly bars hold 0.81 of the daily volume (range 0.74 to 1.62, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
    },
    "warnings": {}
   }
  },
- "seconds": 59
+ "seconds": 60
 }
