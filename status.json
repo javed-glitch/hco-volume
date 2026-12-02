@@ -1,50 +1,60 @@
 {
- "generated_at": "2026-12-01T15:30:44Z",
+ "generated_at": "2026-12-02T13:38:19Z",
  "registry": "registry",
- "registry_updated": "2026-11-23",
+ "registry_updated": "2026-12-02",
  "market_reference_date": "2026-12-01",
- "symbols": 17,
+ "symbols": 23,
  "quality_counts": {
-  "OK": 0,
-  "DEGRADED": 15,
-  "BAD": 2
+  "OK": 10,
+  "DEGRADED": 10,
+  "BAD": 3
  },
  "per_symbol": {
-  "TSLA": "DEGRADED",
-  "PLTR": "DEGRADED",
+  "TSLA": "OK",
+  "PLTR": "OK",
   "NVDA": "BAD",
-  "ZETA": "DEGRADED",
-  "AMAT": "DEGRADED",
-  "AMD": "DEGRADED",
-  "MU": "DEGRADED",
-  "AVGO": "DEGRADED",
+  "ZETA": "OK",
+  "AMAT": "OK",
+  "AMD": "OK",
+  "MU": "OK",
+  "AVGO": "OK",
   "GOOGL": "BAD",
-  "APP": "DEGRADED",
-  "BE": "DEGRADED",
-  "MRVL": "DEGRADED",
+  "APP": "OK",
+  "BE": "OK",
+  "MRVL": "OK",
   "VUSA": "DEGRADED",
   "ISUS": "DEGRADED",
   "ISWD": "DEGRADED",
   "EQQQ": "DEGRADED",
-  "SMGB": "DEGRADED"
+  "SMGB": "DEGRADED",
+  "CRDO": "DEGRADED",
+  "AMSC": "DEGRADED",
+  "CBRS": "DEGRADED",
+  "PAYS": "DEGRADED",
+  "COCO": "BAD",
+  "MLI": "DEGRADED"
  },
  "problems": {
   "NVDA": {
    "failed": {
-    "intraday_vs_daily": "hourly bars hold 0.89 of the daily volume (range 0.77 to 2.31, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
+    "intraday_vs_daily": "hourly bars hold 0.88 of the daily volume (range 0.72 to 2.31, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
    },
-   "warnings": {
-    "hourly_completeness": "odd number of hourly bars: 2026-12-01 has 2 (a missing bar changes that day's 4H blocks)"
-   }
+   "warnings": {}
   },
   "GOOGL": {
    "failed": {
-    "intraday_vs_daily": "hourly bars hold 0.80 of the daily volume (range 0.74 to 1.62, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
+    "intraday_vs_daily": "hourly bars hold 0.80 of the daily volume (range 0.59 to 1.62, 10 sessions); 5-minute/hourly 1.03: 5-minute and hourly volumes disagree by more than 2 percent"
+   },
+   "warnings": {}
+  },
+  "COCO": {
+   "failed": {
+    "intraday_vs_daily": "hourly bars hold 0.82 of the daily volume (range 0.36 to 0.92, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
    },
    "warnings": {
-    "hourly_completeness": "odd number of hourly bars: 2026-12-01 has 2 (a missing bar changes that day's 4H blocks)"
+    "hourly_completeness": "odd number of hourly bars: 2026-11-27 has 3 (a missing bar changes that day's 4H blocks)"
    }
   }
  },
- "seconds": 65
+ "seconds": 85
 }

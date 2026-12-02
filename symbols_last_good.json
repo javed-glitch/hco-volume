@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-12-02",
  "groups": [
   "Satellites",
   "Swing-eligible",
@@ -173,6 +173,65 @@
     "cycle"
    ],
    "etf": true
+  },
+  {
+   "sym": "CRDO",
+   "group": "Watch",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "options",
+    "intraday"
+   ]
+  },
+  {
+   "sym": "AMSC",
+   "group": "Watch",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "options",
+    "intraday"
+   ]
+  },
+  {
+   "sym": "CBRS",
+   "group": "Watch",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "options",
+    "intraday"
+   ]
+  },
+  {
+   "sym": "PAYS",
+   "group": "Watch",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "intraday"
+   ]
+  },
+  {
+   "sym": "COCO",
+   "group": "Watch",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "options",
+    "intraday"
+   ]
+  },
+  {
+   "sym": "MLI",
+   "group": "Watch",
+   "ccy": "$",
+   "feeds": [
+    "cycle",
+    "options",
+    "intraday"
+   ]
   }
  ]
 }
