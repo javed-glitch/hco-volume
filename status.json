@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:55:18Z",
+ "generated_at": "2026-12-03T21:34:26Z",
  "registry": "registry",
  "registry_updated": "2026-12-02",
  "market_reference_date": "2026-12-03",
@@ -49,12 +49,12 @@
   },
   "COCO": {
    "failed": {
-    "intraday_vs_daily": "hourly bars hold 0.82 of the daily volume (range 0.36 to 0.92, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
+    "intraday_vs_daily": "hourly bars hold 0.81 of the daily volume (range 0.36 to 0.92, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
    },
    "warnings": {
     "hourly_completeness": "odd number of hourly bars: 2026-11-27 has 3 (a missing bar changes that day's 4H blocks)"
    }
   }
  },
- "seconds": 90
+ "seconds": 85
 }
