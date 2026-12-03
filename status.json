@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T17:28:46Z",
+ "generated_at": "2026-12-03T15:30:44Z",
  "registry": "registry",
  "registry_updated": "2026-12-02",
- "market_reference_date": "2026-12-02",
+ "market_reference_date": "2026-12-03",
  "symbols": 23,
  "quality_counts": {
   "OK": 0,
@@ -40,7 +40,7 @@
     "intraday_vs_daily": "hourly bars hold 0.88 of the daily volume (range 0.72 to 2.31, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
    },
    "warnings": {
-    "hourly_completeness": "odd number of hourly bars: 2026-12-02 has 3 (a missing bar changes that day's 4H blocks)"
+    "hourly_completeness": "odd number of hourly bars: 2026-12-03 has 2 (a missing bar changes that day's 4H blocks)"
    }
   },
   "GOOGL": {
@@ -48,7 +48,7 @@
     "intraday_vs_daily": "hourly bars hold 0.80 of the daily volume (range 0.59 to 1.62, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
    },
    "warnings": {
-    "hourly_completeness": "odd number of hourly bars: 2026-12-02 has 3 (a missing bar changes that day's 4H blocks)"
+    "hourly_completeness": "odd number of hourly bars: 2026-12-03 has 2 (a missing bar changes that day's 4H blocks)"
    }
   },
   "COCO": {
@@ -56,9 +56,9 @@
     "intraday_vs_daily": "hourly bars hold 0.82 of the daily volume (range 0.36 to 0.92, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
    },
    "warnings": {
-    "hourly_completeness": "odd number of hourly bars: 2026-11-27 has 3 (a missing bar changes that day's 4H blocks)"
+    "hourly_completeness": "odd number of hourly bars: 2026-11-27 has 3, 2026-12-03 has 2 (a missing bar changes that day's 4H blocks)"
    }
   }
  },
- "seconds": 88
+ "seconds": 84
 }
