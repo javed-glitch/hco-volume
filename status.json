@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-08T15:30:49Z",
+ "generated_at": "2026-12-09T01:42:48Z",
  "registry": "registry",
  "registry_updated": "2026-12-02",
  "market_reference_date": "2026-12-08",
  "symbols": 23,
  "quality_counts": {
-  "OK": 0,
-  "DEGRADED": 20,
+  "OK": 10,
+  "DEGRADED": 10,
   "BAD": 3
  },
  "per_symbol": {
-  "TSLA": "DEGRADED",
-  "PLTR": "DEGRADED",
+  "TSLA": "OK",
+  "PLTR": "OK",
   "NVDA": "BAD",
-  "ZETA": "DEGRADED",
-  "AMAT": "DEGRADED",
-  "AMD": "DEGRADED",
-  "MU": "DEGRADED",
-  "AVGO": "DEGRADED",
+  "ZETA": "OK",
+  "AMAT": "OK",
+  "AMD": "OK",
+  "MU": "OK",
+  "AVGO": "OK",
   "GOOGL": "BAD",
-  "APP": "DEGRADED",
-  "BE": "DEGRADED",
-  "MRVL": "DEGRADED",
+  "APP": "OK",
+  "BE": "OK",
+  "MRVL": "OK",
   "VUSA": "DEGRADED",
   "ISUS": "DEGRADED",
   "ISWD": "DEGRADED",
@@ -37,28 +37,24 @@
  "problems": {
   "NVDA": {
    "failed": {
-    "intraday_vs_daily": "hourly bars hold 0.88 of the daily volume (range 0.72 to 2.31, 10 sessions); 5-minute/hourly 1.21: 5-minute and hourly volumes disagree by more than 2 percent"
+    "intraday_vs_daily": "hourly bars hold 0.89 of the daily volume (range 0.72 to 2.31, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
    },
-   "warnings": {
-    "hourly_completeness": "odd number of hourly bars: 2026-12-08 has 2 (a missing bar changes that day's 4H blocks)"
-   }
+   "warnings": {}
   },
   "GOOGL": {
    "failed": {
-    "intraday_vs_daily": "hourly bars hold 0.79 of the daily volume (range 0.59 to 1.62, 10 sessions); 5-minute/hourly 1.09: 5-minute and hourly volumes disagree by more than 2 percent"
+    "intraday_vs_daily": "hourly bars hold 0.80 of the daily volume (range 0.59 to 1.62, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
    },
-   "warnings": {
-    "hourly_completeness": "odd number of hourly bars: 2026-12-08 has 2 (a missing bar changes that day's 4H blocks)"
-   }
+   "warnings": {}
   },
   "COCO": {
    "failed": {
     "intraday_vs_daily": "hourly bars hold 0.82 of the daily volume (range 0.36 to 0.92, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
    },
    "warnings": {
-    "hourly_completeness": "odd number of hourly bars: 2026-11-27 has 3, 2026-12-08 has 2 (a missing bar changes that day's 4H blocks)"
+    "hourly_completeness": "odd number of hourly bars: 2026-11-27 has 3 (a missing bar changes that day's 4H blocks)"
    }
   }
  },
- "seconds": 83
+ "seconds": 90
 }
