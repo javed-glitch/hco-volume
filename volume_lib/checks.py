@@ -98,7 +98,8 @@ def intraday_coverage(daily, hourly, tz, sessions=10):
     dd = daily["Volume"].astype(float).copy()
     dd.index = pd.DatetimeIndex(dd.index).tz_localize(None).normalize() if dd.index.tz is not None else pd.DatetimeIndex(dd.index).normalize()
     hs = day_sum(hourly)
-    j = pd.DataFrame({"daily": dd, "hourly": hs}).dropna().tail(sessions + 1).iloc[:-1]
+    j = pd.DataFrame({"daily": dd, "hourly": hs}).dropna()
+    j = j[j["daily"] > 0].tail(sessions + 1).iloc[:-1]  # a zero-volume daily bar would divide to inf and break the JSON write
     if len(j) < 5:
         return None
     r = (j["hourly"] / j["daily"])
