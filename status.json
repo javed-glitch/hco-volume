@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:15:26Z",
+ "generated_at": "2026-12-23T02:23:02Z",
  "registry": "registry",
  "registry_updated": "2026-12-02",
  "market_reference_date": "2026-12-22",
@@ -43,7 +43,7 @@
   },
   "NVDA": {
    "failed": {
-    "intraday_vs_daily": "hourly bars hold 0.85 of the daily volume (range 0.63 to 0.91, 10 sessions); 5-minute/hourly 1.15: 5-minute and hourly volumes disagree by more than 2 percent"
+    "intraday_vs_daily": "hourly bars hold 0.85 of the daily volume (range 0.63 to 0.90, 10 sessions); 5-minute/hourly 1.15: 5-minute and hourly volumes disagree by more than 2 percent"
    },
    "warnings": {}
   },
@@ -54,5 +54,5 @@
    "warnings": {}
   }
  },
- "seconds": 91
+ "seconds": 81
 }
