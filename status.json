@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-25T02:36:05Z",
+ "generated_at": "2026-12-25T15:30:46Z",
  "registry": "registry",
  "registry_updated": "2026-12-02",
  "market_reference_date": "2026-12-24",
  "symbols": 23,
  "quality_counts": {
-  "OK": 9,
+  "OK": 8,
   "DEGRADED": 11,
-  "BAD": 3
+  "BAD": 4
  },
  "per_symbol": {
   "TSLA": "BAD",
   "PLTR": "OK",
-  "NVDA": "OK",
+  "NVDA": "BAD",
   "ZETA": "BAD",
   "AMAT": "OK",
   "AMD": "OK",
@@ -37,13 +37,19 @@
  "problems": {
   "TSLA": {
    "failed": {
-    "intraday_vs_daily": "hourly bars hold 0.86 of the daily volume (range 0.64 to 1.18, 10 sessions); 5-minute/hourly 1.04: 5-minute and hourly volumes disagree by more than 2 percent"
+    "intraday_vs_daily": "hourly bars hold 0.86 of the daily volume (range 0.64 to 1.18, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
+   },
+   "warnings": {}
+  },
+  "NVDA": {
+   "failed": {
+    "intraday_vs_daily": "hourly bars hold 0.85 of the daily volume (range 0.63 to 0.89, 10 sessions); 5-minute/hourly 1.31: 5-minute and hourly volumes disagree by more than 2 percent"
    },
    "warnings": {}
   },
   "ZETA": {
    "failed": {
-    "intraday_vs_daily": "hourly bars hold 0.83 of the daily volume (range 0.35 to 1.34, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
+    "intraday_vs_daily": "hourly bars hold 0.83 of the daily volume (range 0.35 to 0.88, 10 sessions); 5-minute/hourly 1.00: unstable, intraday volume not usable"
    },
    "warnings": {}
   },
@@ -54,5 +60,5 @@
    "warnings": {}
   }
  },
- "seconds": 87
+ "seconds": 88
 }
