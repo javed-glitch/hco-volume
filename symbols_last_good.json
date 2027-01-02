@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2027-01-02",
  "groups": [
   "Satellites",
   "Swing-eligible",
@@ -86,16 +86,6 @@
   {
    "sym": "GOOGL",
    "group": "Satellites",
-   "ccy": "$",
-   "feeds": [
-    "cycle",
-    "options",
-    "intraday"
-   ]
-  },
-  {
-   "sym": "APP",
-   "group": "Watch",
    "ccy": "$",
    "feeds": [
     "cycle",

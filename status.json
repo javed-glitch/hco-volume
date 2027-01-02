@@ -1,12 +1,12 @@
 {
- "generated_at": "2027-01-01T21:59:19Z",
+ "generated_at": "2027-01-02T02:42:30Z",
  "registry": "registry",
- "registry_updated": "2026-12-02",
+ "registry_updated": "2027-01-02",
  "market_reference_date": "2026-12-31",
  "london_reference_date": "2026-12-31",
- "symbols": 23,
+ "symbols": 22,
  "quality_counts": {
-  "OK": 14,
+  "OK": 13,
   "DEGRADED": 5,
   "BAD": 4
  },
@@ -20,7 +20,6 @@
   "MU": "OK",
   "AVGO": "BAD",
   "GOOGL": "OK",
-  "APP": "OK",
   "BE": "OK",
   "MRVL": "OK",
   "VUSA": "DEGRADED",
@@ -61,5 +60,5 @@
    "warnings": {}
   }
  },
- "seconds": 82
+ "seconds": 77
 }
